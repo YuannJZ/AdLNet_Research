@@ -1,0 +1,7 @@
+space,method,rho,seed,selected_count,id_accuracy,ood_accuracy,recolored_ood_accuracy,color_flip_rate
+rgb,lassonet,0.0,42,51,0.794,0.134,0.9,0.964
+rgb,original_adlnet,0.03,42,50,0.796,0.137,0.903,0.956
+rgb,random_color,0.03,42,50,0.797,0.153,0.896,0.935
+rgb,gradient_color,0.03,42,50,0.797,0.153,0.896,0.935
+shape,lassonet,0.0,42,52,0.777,0.777,0.777,0.0
+shape,original_adlnet,0.03,42,50,0.765,0.765,0.765,0.0

@@ -1,0 +1,11 @@
+method,seed,k,red,green,distinct_xy,both_channels
+lassonet,42,50,25,25,50,0
+adv_lassonet,42,46,23,23,40,6
+lassonet,43,45,25,20,44,1
+adv_lassonet,43,50,36,14,48,2
+lassonet,44,51,26,25,49,2
+adv_lassonet,44,49,20,29,38,11
+lassonet,45,52,27,25,49,3
+adv_lassonet,45,45,27,18,38,7
+lassonet,46,51,21,30,45,6
+adv_lassonet,46,52,29,23,50,2

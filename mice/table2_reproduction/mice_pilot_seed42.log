@@ -1,0 +1,28 @@
+Device: cuda
+Datasets: ['MICE']
+Methods: ['Vanilla LassoNet', 'FISTA-Net', 'Deep-Lasso', 'Proposed Method']
+
+===== Dataset: MICE =====
+X shape: (1080, 77), Y shape: (1080,)
+
+--- Seed 42 ---
+Running Vanilla LassoNet ...
+seed=42 | method=Vanilla LassoNet | selected=53/77 | val=0.8704 | test=0.8241
+Running FISTA-Net ...
+seed=42 | method=FISTA-Net | selected=48/77 | val=0.9537 | test=0.9444
+Running Deep-Lasso ...
+seed=42 | method=Deep-Lasso | selected=50/77 | val=0.6667 | test=0.6204
+Running Proposed Method ...
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=0.205 (selected automatically) might be too large.
+Features start to disappear at current_lambda=0.350.
+  warnings.warn(
+seed=42 | method=Proposed Method | selected=49/77 | val=0.9167 | test=0.8889
+
+===== Output =====
+Raw runs CSV: outputs/exp1_main_benchmark/mice_pilot_seed42_raw_runs.csv
+Summary CSV: outputs/exp1_main_benchmark/mice_pilot_seed42_summary.csv
+Table 2 CSV: outputs/exp1_main_benchmark/mice_pilot_seed42_table2.csv
+
+real	38m20.969s
+user	38m16.852s
+sys	0m4.639s

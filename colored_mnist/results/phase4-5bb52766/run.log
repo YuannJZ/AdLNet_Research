@@ -1,0 +1,332 @@
+shape_only path=1 lambda=0 mean batch L2=0.030000, max error=0
+Verified shape_only 0.0
+equal_energy path=1 lambda=0 mean batch L2=0.030000, max error=3.7e-09
+Verified equal_energy 3.725290298461914e-09
+color_only path=1 lambda=0 mean batch L2=0.030000, max error=1.9e-09
+Verified color_only 1.862645149230957e-09
+Selecting seed=42 method=shape_only train=(5400, 1568)
+shape_only path=1 lambda=0 mean batch L2=0.030000, max error=5.6e-09
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=1.638 (selected automatically) might be too large.
+Features start to disappear at current_lambda=2.162.
+  warnings.warn(
+shape_only path=50 lambda=4.2387 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=100 lambda=11.409 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=150 lambda=30.708 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=200 lambda=82.652 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=250 lambda=222.47 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=300 lambda=598.79 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=350 lambda=1611.7 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=400 lambda=4338 mean batch L2=0.030000, max error=5.6e-09
+Traceback (most recent call last):
+  File "/workspace/Adversarial-LassoNet/marco/run_phase4.py", line 63, in <module>
+    base.main(Path(sys.argv[1]))
+  File "/workspace/Adversarial-LassoNet/marco/run_phase3a.py", line 172, in main
+    record = train(args, method, seed, clean, model_class, step)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/Adversarial-LassoNet/marco/run_phase3a.py", line 108, in train
+    result = shared.run_pair(args, seed, config, [clean], step)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/Adversarial-LassoNet/marco/resume_phase12.py", line 63, in run_pair
+    path = model.path(train, labels, X_val=valid, y_val=val_labels, return_state_dicts=True,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py", line 471, in path
+    last = self._train(
+           ^^^^^^^^^^^^
+  File "/workspace/Adversarial-LassoNet/marco/results/phase4-5bb52766/phase3_model.py", line 176, in _train
+    optimizer.step(closure)
+  File "/workspace/venv/lib/python3.12/site-packages/torch/optim/optimizer.py", line 549, in wrapper
+    out = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv/lib/python3.12/site-packages/torch/optim/optimizer.py", line 79, in _use_grad
+    ret = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv/lib/python3.12/site-packages/torch/optim/sgd.py", line 116, in step
+    loss = closure()
+           ^^^^^^^^^
+  File "/workspace/Adversarial-LassoNet/marco/results/phase4-5bb52766/phase3_model.py", line 155, in closure
+    crit = self.intervention.loss(model, self.criterion, xb, yb, grad, lambda_, crit_clean)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/Adversarial-LassoNet/marco/run_phase3a.py", line 77, in loss
+    delta = self.perturb(grad.detach(), lam)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/Adversarial-LassoNet/marco/run_phase4.py", line 28, in perturb
+    self.finish()
+  File "/workspace/Adversarial-LassoNet/marco/run_phase4.py", line 49, in finish
+    super().finish()
+  File "/workspace/Adversarial-LassoNet/marco/run_phase3a.py", line 38, in finish
+    raise RuntimeError(f"Budget or numerical error at {self.current}: {error}")
+RuntimeError: Budget or numerical error at 4789.488770554031: 0.029999999329447746
+shape_only path=1 lambda=0 mean batch L2=0.022500, max error=3.7e-09
+Verified shape_only 3.725290298461914e-09
+equal_energy path=1 lambda=0 mean batch L2=0.020303, max error=3.7e-09
+Verified equal_energy 3.725290298461914e-09
+color_only path=1 lambda=0 mean batch L2=0.015000, max error=5.6e-09
+Verified color_only 5.587935447692871e-09
+Selecting seed=42 method=shape_only train=(5400, 1568)
+shape_only path=1 lambda=0 mean batch L2=0.030000, max error=5.6e-09
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=1.638 (selected automatically) might be too large.
+Features start to disappear at current_lambda=2.162.
+  warnings.warn(
+shape_only path=50 lambda=4.2387 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=100 lambda=11.409 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=150 lambda=30.708 mean batch L2=0.030000, max error=1.9e-09
+shape_only path=200 lambda=82.652 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=250 lambda=222.47 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=300 lambda=598.79 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=350 lambda=1611.7 mean batch L2=0.030000, max error=1.9e-09
+shape_only path=400 lambda=4338 mean batch L2=0.030000, max error=5.6e-09
+{'seed': 42, 'selector': 'shape_only', 'refit': 'lassonet', 'k': 47, 'sparsity': 0.9700255102040817, 'id_accuracy': 0.8655, 'ood_accuracy': 0.5365, 'gap': 0.32900000000000007}
+Saved 1/15
+Selecting seed=42 method=equal_energy train=(5400, 1568)
+equal_energy path=1 lambda=0 mean batch L2=0.030000, max error=3.7e-09
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=1.638 (selected automatically) might be too large.
+Features start to disappear at current_lambda=2.078.
+  warnings.warn(
+equal_energy path=50 lambda=4.2387 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=100 lambda=11.409 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=150 lambda=30.708 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=200 lambda=82.652 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=250 lambda=222.47 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=300 lambda=598.79 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=350 lambda=1611.7 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=400 lambda=4338 mean batch L2=0.030000, max error=3.7e-09
+{'seed': 42, 'selector': 'equal_energy', 'refit': 'lassonet', 'k': 46, 'sparsity': 0.9706632653061225, 'id_accuracy': 0.859, 'ood_accuracy': 0.529, 'gap': 0.32999999999999996}
+Saved 2/15
+Selecting seed=42 method=color_only train=(5400, 1568)
+color_only path=1 lambda=0 mean batch L2=0.030000, max error=5.6e-09
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=1.638 (selected automatically) might be too large.
+Features start to disappear at current_lambda=2.162.
+  warnings.warn(
+color_only path=50 lambda=4.2387 mean batch L2=0.030000, max error=5.6e-09
+color_only path=100 lambda=11.409 mean batch L2=0.030000, max error=3.7e-09
+color_only path=150 lambda=30.708 mean batch L2=0.030000, max error=3.7e-09
+color_only path=200 lambda=82.652 mean batch L2=0.030000, max error=5.6e-09
+color_only path=250 lambda=222.47 mean batch L2=0.030000, max error=5.6e-09
+color_only path=300 lambda=598.79 mean batch L2=0.030000, max error=5.6e-09
+color_only path=350 lambda=1611.7 mean batch L2=0.030000, max error=5.6e-09
+color_only path=400 lambda=4338 mean batch L2=0.030000, max error=5.6e-09
+{'seed': 42, 'selector': 'color_only', 'refit': 'lassonet', 'k': 47, 'sparsity': 0.9700255102040817, 'id_accuracy': 0.856, 'ood_accuracy': 0.5365, 'gap': 0.3195}
+Saved 3/15
+Selecting seed=43 method=shape_only train=(5400, 1568)
+shape_only path=1 lambda=0 mean batch L2=0.030000, max error=5.6e-09
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=0.819 (selected automatically) might be too large.
+Features start to disappear at current_lambda=1.344.
+  warnings.warn(
+shape_only path=50 lambda=2.1193 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=100 lambda=5.7044 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=150 lambda=15.354 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=200 lambda=41.326 mean batch L2=0.030000, max error=1.9e-09
+shape_only path=250 lambda=111.23 mean batch L2=0.030000, max error=1.9e-09
+shape_only path=300 lambda=299.39 mean batch L2=0.030000, max error=1.9e-09
+shape_only path=350 lambda=805.84 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=400 lambda=2169 mean batch L2=0.030000, max error=3.7e-09
+{'seed': 43, 'selector': 'shape_only', 'refit': 'lassonet', 'k': 50, 'sparsity': 0.9681122448979592, 'id_accuracy': 0.849, 'ood_accuracy': 0.4655, 'gap': 0.38349999999999995}
+Saved 4/15
+Selecting seed=43 method=equal_energy train=(5400, 1568)
+equal_energy path=1 lambda=0 mean batch L2=0.030000, max error=3.7e-09
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=0.819 (selected automatically) might be too large.
+Features start to disappear at current_lambda=1.170.
+  warnings.warn(
+equal_energy path=50 lambda=2.1193 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=100 lambda=5.7044 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=150 lambda=15.354 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=200 lambda=41.326 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=250 lambda=111.23 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=300 lambda=299.39 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=350 lambda=805.84 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=400 lambda=2169 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=450 lambda=5838 mean batch L2=0.026581, max error=3.7e-09
+{'seed': 43, 'selector': 'equal_energy', 'refit': 'lassonet', 'k': 50, 'sparsity': 0.9681122448979592, 'id_accuracy': 0.8595, 'ood_accuracy': 0.5485, 'gap': 0.31100000000000005}
+Saved 5/15
+Selecting seed=43 method=color_only train=(5400, 1568)
+color_only path=1 lambda=0 mean batch L2=0.030000, max error=5.6e-09
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=0.819 (selected automatically) might be too large.
+Features start to disappear at current_lambda=1.318.
+  warnings.warn(
+color_only path=50 lambda=2.1193 mean batch L2=0.030000, max error=5.6e-09
+color_only path=100 lambda=5.7044 mean batch L2=0.030000, max error=5.6e-09
+color_only path=150 lambda=15.354 mean batch L2=0.030000, max error=5.6e-09
+color_only path=200 lambda=41.326 mean batch L2=0.030000, max error=5.6e-09
+color_only path=250 lambda=111.23 mean batch L2=0.030000, max error=3.7e-09
+color_only path=300 lambda=299.39 mean batch L2=0.030000, max error=3.7e-09
+color_only path=350 lambda=805.84 mean batch L2=0.030000, max error=3.7e-09
+color_only path=400 lambda=2169 mean batch L2=0.030000, max error=3.7e-09
+{'seed': 43, 'selector': 'color_only', 'refit': 'lassonet', 'k': 51, 'sparsity': 0.9674744897959183, 'id_accuracy': 0.8655, 'ood_accuracy': 0.5575, 'gap': 0.30800000000000005}
+Saved 6/15
+Selecting seed=44 method=shape_only train=(5400, 1568)
+shape_only path=1 lambda=0 mean batch L2=0.030000, max error=5.6e-09
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=0.819 (selected automatically) might be too large.
+Features start to disappear at current_lambda=1.344.
+  warnings.warn(
+shape_only path=50 lambda=2.1193 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=100 lambda=5.7044 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=150 lambda=15.354 mean batch L2=0.030000, max error=1.9e-09
+shape_only path=200 lambda=41.326 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=250 lambda=111.23 mean batch L2=0.030000, max error=3.7e-09
+shape_only path=300 lambda=299.39 mean batch L2=0.030000, max error=1.9e-09
+shape_only path=350 lambda=805.84 mean batch L2=0.030000, max error=1.9e-09
+shape_only path=400 lambda=2169 mean batch L2=0.030000, max error=5.6e-09
+{'seed': 44, 'selector': 'shape_only', 'refit': 'lassonet', 'k': 46, 'sparsity': 0.9706632653061225, 'id_accuracy': 0.852, 'ood_accuracy': 0.502, 'gap': 0.35}
+shape_only path=450 lambda=5838 mean batch L2=0.028395, max error=5.6e-09
+Saved 7/15
+Selecting seed=44 method=equal_energy train=(5400, 1568)
+equal_energy path=1 lambda=0 mean batch L2=0.030000, max error=3.7e-09
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=0.819 (selected automatically) might be too large.
+Features start to disappear at current_lambda=1.170.
+  warnings.warn(
+equal_energy path=50 lambda=2.1193 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=100 lambda=5.7044 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=150 lambda=15.354 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=200 lambda=41.326 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=250 lambda=111.23 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=300 lambda=299.39 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=350 lambda=805.84 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=400 lambda=2169 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=450 lambda=5838 mean batch L2=0.028326, max error=3.7e-09
+{'seed': 44, 'selector': 'equal_energy', 'refit': 'lassonet', 'k': 50, 'sparsity': 0.9681122448979592, 'id_accuracy': 0.857, 'ood_accuracy': 0.482, 'gap': 0.375}
+Saved 8/15
+Selecting seed=44 method=color_only train=(5400, 1568)
+color_only path=1 lambda=0 mean batch L2=0.030000, max error=5.6e-09
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=0.819 (selected automatically) might be too large.
+Features start to disappear at current_lambda=1.318.
+  warnings.warn(
+color_only path=50 lambda=2.1193 mean batch L2=0.030000, max error=5.6e-09
+color_only path=100 lambda=5.7044 mean batch L2=0.030000, max error=3.7e-09
+color_only path=150 lambda=15.354 mean batch L2=0.030000, max error=5.6e-09
+color_only path=200 lambda=41.326 mean batch L2=0.030000, max error=5.6e-09
+color_only path=250 lambda=111.23 mean batch L2=0.030000, max error=5.6e-09
+color_only path=300 lambda=299.39 mean batch L2=0.030000, max error=3.7e-09
+color_only path=350 lambda=805.84 mean batch L2=0.030000, max error=3.7e-09
+color_only path=400 lambda=2169 mean batch L2=0.030000, max error=5.6e-09
+{'seed': 44, 'selector': 'color_only', 'refit': 'lassonet', 'k': 49, 'sparsity': 0.96875, 'id_accuracy': 0.8505, 'ood_accuracy': 0.475, 'gap': 0.37550000000000006}
+Saved 9/15
+Selecting seed=45 method=shape_only train=(5400, 1568)
+shape_only path=1 lambda=0 mean batch L2=0.030000, max error=5.6e-09
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=0.819 (selected automatically) might be too large.
+Features start to disappear at current_lambda=1.371.
+  warnings.warn(
+shape_only path=50 lambda=2.1193 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=100 lambda=5.7044 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=150 lambda=15.354 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=200 lambda=41.326 mean batch L2=0.030000, max error=3.7e-09
+shape_only path=250 lambda=111.23 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=300 lambda=299.39 mean batch L2=0.030000, max error=1.9e-09
+shape_only path=350 lambda=805.84 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=400 lambda=2169 mean batch L2=0.030000, max error=3.7e-09
+shape_only path=450 lambda=5838 mean batch L2=0.027488, max error=5.6e-09
+Feature budget missed: 57 at seed 45, shape_only: [[635.4006512752179, 77], [648.1086643007222, 70], [661.0708375867367, 60], [674.2922543384715, 60], [687.778099425241, 61], [701.5336614137458, 61], [715.5643346420208, 61], [729.8756213348612, 61], [744.4731337615584, 61], [759.3625964367895, 61], [774.5498483655253, 61], [790.0408453328358, 57], [805.8416622394925, 57], [821.9584954842824, 57], [838.397665393968, 43], [855.1656187018474, 43], [872.2689310758843, 41], [889.714309697402, 41], [907.5085958913501, 41], [925.6587678091771, 37], [944.1719431653606, 37], [963.0553820286679, 37], [982.3164896692413, 37]]
+Selecting seed=45 method=shape_only train=(5400, 1568)
+shape_only path=1 lambda=0 mean batch L2=0.030000, max error=5.6e-09
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=0.819 (selected automatically) might be too large.
+Features start to disappear at current_lambda=1.371.
+  warnings.warn(
+shape_only path=50 lambda=2.1193 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=100 lambda=5.7044 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=150 lambda=15.354 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=200 lambda=41.326 mean batch L2=0.030000, max error=3.7e-09
+shape_only path=250 lambda=111.23 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=300 lambda=299.39 mean batch L2=0.030000, max error=1.9e-09
+Refining at k=77, multiplier=1.005
+shape_only path=350 lambda=674.59 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=400 lambda=1034.1 mean batch L2=0.030000, max error=1.9e-09
+shape_only path=450 lambda=2783.3 mean batch L2=0.030000, max error=1.9e-09
+{'seed': 45, 'selector': 'shape_only', 'refit': 'lassonet', 'k': 46, 'sparsity': 0.9706632653061225, 'id_accuracy': 0.859, 'ood_accuracy': 0.519, 'gap': 0.33999999999999997}
+Saved 10/15
+Selecting seed=45 method=equal_energy train=(5400, 1568)
+equal_energy path=1 lambda=0 mean batch L2=0.030000, max error=3.7e-09
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=0.819 (selected automatically) might be too large.
+Features start to disappear at current_lambda=1.193.
+  warnings.warn(
+equal_energy path=50 lambda=2.1193 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=100 lambda=5.7044 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=150 lambda=15.354 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=200 lambda=41.326 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=250 lambda=111.23 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=300 lambda=299.39 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=350 lambda=805.84 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=400 lambda=2169 mean batch L2=0.030000, max error=3.7e-09
+Feature budget missed: 56 at seed 45, equal_energy: [[575.5019464459589, 78], [587.0119853748781, 78], [598.7522250823757, 64], [610.7272695840232, 64], [622.9418149757038, 73], [635.4006512752179, 73], [648.1086643007222, 65], [661.0708375867367, 65], [674.2922543384715, 65], [687.778099425241, 71], [701.5336614137458, 71], [715.5643346420208, 71], [729.8756213348612, 56], [744.4731337615584, 56], [759.3625964367895, 56], [774.5498483655253, 56], [790.0408453328358, 56], [805.8416622394925, 40], [821.9584954842824, 40], [838.397665393968, 40], [855.1656187018474, 40], [872.2689310758843, 33], [889.714309697402, 33], [907.5085958913501, 33], [925.6587678091771, 33], [944.1719431653606, 33], [963.0553820286679, 33], [982.3164896692413, 33], [1001.9628194626262, 33], [1022.0020758518787, 34], [1042.4421173689163, 34], [1063.2909597162948, 34], [1084.5567789106208, 34], [1106.2479144888332, 34], [1128.37287277861, 34], [1150.940330234182, 34], [1173.9591368388658, 34], [1197.4383195756432, 34]]
+Selecting seed=45 method=equal_energy train=(5400, 1568)
+equal_energy path=1 lambda=0 mean batch L2=0.030000, max error=3.7e-09
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=0.819 (selected automatically) might be too large.
+Features start to disappear at current_lambda=1.193.
+  warnings.warn(
+equal_energy path=50 lambda=2.1193 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=100 lambda=5.7044 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=150 lambda=15.354 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=200 lambda=41.326 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=250 lambda=111.23 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=300 lambda=299.39 mean batch L2=0.030000, max error=3.7e-09
+Refining at k=78, multiplier=1.005
+equal_energy path=350 lambda=626.43 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=400 lambda=803.85 mean batch L2=0.030000, max error=3.7e-09
+Refining at k=42, multiplier=1.005
+equal_energy path=450 lambda=2131.8 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=500 lambda=5737.9 mean batch L2=0.027907, max error=3.7e-09
+{'seed': 45, 'selector': 'equal_energy', 'refit': 'lassonet', 'k': 50, 'sparsity': 0.9681122448979592, 'id_accuracy': 0.8565, 'ood_accuracy': 0.502, 'gap': 0.35450000000000004}
+Saved 11/15
+Selecting seed=45 method=color_only train=(5400, 1568)
+color_only path=1 lambda=0 mean batch L2=0.030000, max error=5.6e-09
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=0.819 (selected automatically) might be too large.
+Features start to disappear at current_lambda=1.344.
+  warnings.warn(
+color_only path=50 lambda=2.1193 mean batch L2=0.030000, max error=5.6e-09
+color_only path=100 lambda=5.7044 mean batch L2=0.030000, max error=5.6e-09
+color_only path=150 lambda=15.354 mean batch L2=0.030000, max error=5.6e-09
+color_only path=200 lambda=41.326 mean batch L2=0.030000, max error=5.6e-09
+color_only path=250 lambda=111.23 mean batch L2=0.030000, max error=5.6e-09
+color_only path=300 lambda=299.39 mean batch L2=0.030000, max error=5.6e-09
+color_only path=350 lambda=805.84 mean batch L2=0.030000, max error=1.9e-09
+color_only path=400 lambda=2169 mean batch L2=0.030000, max error=3.7e-09
+{'seed': 45, 'selector': 'color_only', 'refit': 'lassonet', 'k': 49, 'sparsity': 0.96875, 'id_accuracy': 0.851, 'ood_accuracy': 0.482, 'gap': 0.369}
+Saved 12/15
+Selecting seed=46 method=shape_only train=(5400, 1568)
+shape_only path=1 lambda=0 mean batch L2=0.030000, max error=5.6e-09
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=1.638 (selected automatically) might be too large.
+Features start to disappear at current_lambda=2.162.
+  warnings.warn(
+shape_only path=50 lambda=4.2387 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=100 lambda=11.409 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=150 lambda=30.708 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=200 lambda=82.652 mean batch L2=0.030000, max error=1.9e-09
+shape_only path=250 lambda=222.47 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=300 lambda=598.79 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=350 lambda=1611.7 mean batch L2=0.030000, max error=5.6e-09
+shape_only path=400 lambda=4338 mean batch L2=0.030000, max error=5.6e-09
+{'seed': 46, 'selector': 'shape_only', 'refit': 'lassonet', 'k': 51, 'sparsity': 0.9674744897959183, 'id_accuracy': 0.8535, 'ood_accuracy': 0.4495, 'gap': 0.404}
+Saved 13/15
+Selecting seed=46 method=equal_energy train=(5400, 1568)
+equal_energy path=1 lambda=0 mean batch L2=0.030000, max error=3.7e-09
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=0.819 (selected automatically) might be too large.
+Features start to disappear at current_lambda=1.242.
+  warnings.warn(
+equal_energy path=50 lambda=2.1193 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=100 lambda=5.7044 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=150 lambda=15.354 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=200 lambda=41.326 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=250 lambda=111.23 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=300 lambda=299.39 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=350 lambda=805.84 mean batch L2=0.030000, max error=3.7e-09
+equal_energy path=400 lambda=2169 mean batch L2=0.030000, max error=3.7e-09
+{'seed': 46, 'selector': 'equal_energy', 'refit': 'lassonet', 'k': 54, 'sparsity': 0.965561224489796, 'id_accuracy': 0.857, 'ood_accuracy': 0.5455, 'gap': 0.3115}
+Saved 14/15
+Selecting seed=46 method=color_only train=(5400, 1568)
+color_only path=1 lambda=0 mean batch L2=0.030000, max error=5.6e-09
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=0.819 (selected automatically) might be too large.
+Features start to disappear at current_lambda=1.344.
+  warnings.warn(
+color_only path=50 lambda=2.1193 mean batch L2=0.030000, max error=5.6e-09
+color_only path=100 lambda=5.7044 mean batch L2=0.030000, max error=5.6e-09
+color_only path=150 lambda=15.354 mean batch L2=0.030000, max error=3.7e-09
+color_only path=200 lambda=41.326 mean batch L2=0.030000, max error=5.6e-09
+color_only path=250 lambda=111.23 mean batch L2=0.030000, max error=5.6e-09
+color_only path=300 lambda=299.39 mean batch L2=0.030000, max error=5.6e-09
+color_only path=350 lambda=805.84 mean batch L2=0.030000, max error=3.7e-09
+color_only path=400 lambda=2169 mean batch L2=0.030000, max error=5.6e-09
+color_only path=450 lambda=5838 mean batch L2=0.028535, max error=5.6e-09
+{'seed': 46, 'selector': 'color_only', 'refit': 'lassonet', 'k': 49, 'sparsity': 0.96875, 'id_accuracy': 0.855, 'ood_accuracy': 0.5315, 'gap': 0.3235}
+Saved 15/15
+Completed 15/15

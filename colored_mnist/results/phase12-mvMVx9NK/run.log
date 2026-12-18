@@ -1,0 +1,22 @@
+Restored [(42, 'adv_lassonet'), (42, 'lassonet'), (43, 'adv_lassonet'), (43, 'lassonet'), (44, 'adv_lassonet'), (44, 'lassonet'), (45, 'lassonet')]
+Selecting seed=45 method=adv_lassonet train=(5400, 1568)
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=0.819 (selected automatically) might be too large.
+Features start to disappear at current_lambda=1.193.
+  warnings.warn(
+Refining at k=74, multiplier=1.005
+Refining at k=41, multiplier=1.005
+{'seed': 45, 'selector': 'adv_lassonet', 'refit': 'adv_lassonet', 'k': 45, 'sparsity': 0.9713010204081632, 'id_accuracy': 0.8575, 'ood_accuracy': 0.536, 'gap': 0.3215}
+{'seed': 45, 'selector': 'adv_lassonet', 'refit': 'lassonet', 'k': 45, 'sparsity': 0.9713010204081632, 'id_accuracy': 0.858, 'ood_accuracy': 0.531, 'gap': 0.32699999999999996}
+Selecting seed=46 method=lassonet train=(5400, 1568)
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=6.554 (selected automatically) might be too large.
+Features start to disappear at current_lambda=7.236.
+  warnings.warn(
+{'seed': 46, 'selector': 'lassonet', 'refit': 'lassonet', 'k': 51, 'sparsity': 0.9674744897959183, 'id_accuracy': 0.847, 'ood_accuracy': 0.484, 'gap': 0.363}
+{'seed': 46, 'selector': 'lassonet', 'refit': 'adv_lassonet', 'k': 51, 'sparsity': 0.9674744897959183, 'id_accuracy': 0.848, 'ood_accuracy': 0.484, 'gap': 0.364}
+Selecting seed=46 method=adv_lassonet train=(5400, 1568)
+/workspace/Adversarial-LassoNet/src/models/lassonet/interfaces.py:486: UserWarning: lambda_start=1.638 (selected automatically) might be too large.
+Features start to disappear at current_lambda=2.037.
+  warnings.warn(
+{'seed': 46, 'selector': 'adv_lassonet', 'refit': 'adv_lassonet', 'k': 52, 'sparsity': 0.9668367346938775, 'id_accuracy': 0.847, 'ood_accuracy': 0.4355, 'gap': 0.4115}
+{'seed': 46, 'selector': 'adv_lassonet', 'refit': 'lassonet', 'k': 52, 'sparsity': 0.9668367346938775, 'id_accuracy': 0.8465, 'ood_accuracy': 0.4625, 'gap': 0.384}
+Completed paired experiment

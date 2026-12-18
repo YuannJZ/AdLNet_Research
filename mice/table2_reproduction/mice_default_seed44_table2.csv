@@ -1,0 +1,2 @@
+Dataset,Vanilla LassoNet,FISTA-Net,Deep-Lasso,Proposed Method
+Mice,84.3% ± 0.0%,92.6% ± 0.0%,56.9% ± 0.0%,90.3% ± 0.0%

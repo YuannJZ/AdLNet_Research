@@ -1,0 +1,7 @@
+patching file /workspace/Adversarial-LassoNet/marco/results/color-perturbation-XZ22tZUa/color_pilot_adversarial.py (read from /workspace/Adversarial-LassoNet/src/models/adversarial_lassonet.py)
+Starting original_adlnet, rho=0.03, seed=42 on cuda
+  k=50, OOD=0.137, recolor flips=0.956, 20.8s
+Starting random_color, rho=0.03, seed=42 on cuda
+  k=50, OOD=0.153, recolor flips=0.935, 23.6s
+Starting gradient_color, rho=0.03, seed=42 on cuda
+  k=50, OOD=0.153, recolor flips=0.935, 24.4s

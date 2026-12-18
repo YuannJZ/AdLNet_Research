@@ -1,0 +1,36 @@
+{
+  "dataset": "MICE",
+  "args": {
+    "base_seed": 43,
+    "runs": 2,
+    "k": 50,
+    "device": "cuda"
+  },
+  "clean_refit": {
+    "k": 50,
+    "lasso_epochs": 1000,
+    "batch_size": 512,
+    "lasso_verbose": 0,
+    "M": 10,
+    "adv_rho": 0.1,
+    "adv_alpha": 0.0,
+    "adv_delta": 1e-12,
+    "stability_weight": 0.0,
+    "grad_norm_weight": 0.0,
+    "prox_lambda_bar_ratio": 0.0
+  },
+  "adlnet_refit": {
+    "k": 50,
+    "lasso_epochs": 1000,
+    "batch_size": 512,
+    "lasso_verbose": 0,
+    "M": 10,
+    "adv_rho": 0.1,
+    "adv_alpha": 1.0,
+    "adv_delta": 1e-12,
+    "stability_weight": 1.0,
+    "grad_norm_weight": 0.1,
+    "prox_lambda_bar_ratio": 1.0
+  },
+  "matching_rule": "Closest shared nonempty sparse count to target k, ties lower."
+}

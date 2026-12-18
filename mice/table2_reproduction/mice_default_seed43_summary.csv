@@ -1,0 +1,5 @@
+dataset,dataset_display,method,method_display,runs,target_k,test_score_mean,test_score_std,test_score_table2,val_score_mean,val_score_std,selected_count_mean,selected_count_std
+MICE,Mice,vanilla_lassonet,Vanilla LassoNet,1,50,0.875,0.0,87.5% ± 0.0%,0.8796296296296297,0.0,46.0,0.0
+MICE,Mice,fista_net,FISTA-Net,1,50,0.9259259259259259,0.0,92.6% ± 0.0%,0.9259259259259259,0.0,48.0,0.0
+MICE,Mice,deep_lasso,Deep-Lasso,1,50,0.5740740740740741,0.0,57.4% ± 0.0%,0.5648148148148148,0.0,50.0,0.0
+MICE,Mice,proposed_method,Proposed Method,1,50,0.9212962962962963,0.0,92.1% ± 0.0%,0.9444444444444444,0.0,51.0,0.0

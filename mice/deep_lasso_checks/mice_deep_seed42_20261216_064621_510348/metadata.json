@@ -1,0 +1,65 @@
+{
+  "args": {
+    "datasets": "MICE",
+    "runs": 1,
+    "base_seed": 42,
+    "k": 50,
+    "device": "cuda",
+    "lasso_epochs": 1000,
+    "batch_size": 512,
+    "lasso_verbose": 0,
+    "fista_batch_size": 256,
+    "fista_n_iters_init": 200,
+    "fista_n_iters_path": 100,
+    "fista_n_iters_refit": 300,
+    "fista_lambda_start": 0.0001,
+    "fista_path_multiplier": 1.5,
+    "fista_lr": 0.001,
+    "fista_weight_decay": 0.0001,
+    "fista_verbose": 0,
+    "deep_lasso_epochs": 200,
+    "deep_lasso_refit_epochs": 200,
+    "deep_lasso_hidden_dim": 0,
+    "deep_lasso_depth": 2,
+    "deep_lasso_dropout": 0.0,
+    "deep_lasso_lr": 0.001,
+    "deep_lasso_weight_decay": 0.0001,
+    "deep_lasso_reg_weight": 0.2,
+    "deep_lasso_selection_metric": "val_loss",
+    "adv_rho": 0.1,
+    "adv_alpha": 1.0,
+    "adv_delta": 1e-12,
+    "stability_weight": 1.0,
+    "grad_norm_weight": 0.1,
+    "prox_lambda_bar_ratio": 1.0,
+    "output_dir": "outputs/exp1_main_benchmark",
+    "output_prefix": "table2"
+  },
+  "deep_lasso_parameters": {
+    "hidden_dim": 0,
+    "depth": 2,
+    "dropout": 0.0,
+    "epochs": 200,
+    "refit_epochs": 200,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "reg_weight": 0.2,
+    "selection_metric": "val_loss"
+  },
+  "training_validation_shape": [
+    864,
+    77
+  ],
+  "test_shape": [
+    216,
+    77
+  ],
+  "validation_size": 108,
+  "validation_overlap": 14,
+  "source_sha256": {
+    "scripts/run_adversarial_lassonet_benchmark.py": "8876c88292605c2a3fec37eb6dc850d34aeb3838af0c85787e7db14fcca5939a",
+    "src/models/deep_lasso_tabular.py": "46dfdb031375b71e36bda2dc99ccf85a0f640e55d4379bb4919b4550cfede77f",
+    "configs/exp1_main_benchmark/table2.yaml": "4373b9d416ca63c6f8e07d33fc4dcc8ed5c95f54c2930efff5a52028bad4974c"
+  },
+  "note": "Both split variants are diagnostic runs, not additional random seeds. Their validation sets differ. Do not select hyperparameters using test scores."
+}

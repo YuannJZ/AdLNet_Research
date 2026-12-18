@@ -1,0 +1,21 @@
+--- adversarial_lassonet.py
++++ color_pilot_adversarial.py
+@@ -154,9 +154,13 @@
+                     if pert_enabled and grad is not None:
+                         grad_for_perturb = grad.detach()
+-                        grad_norm = torch.norm(grad_for_perturb, p=2)
+-                        perturb = self.adv_rho * grad_for_perturb / (
+-                            grad_norm + self.adv_delta
+-                        )
+-                        xb_adv = (xb + perturb).detach()
++                        color_perturbation = getattr(self, "color_perturbation", None)
++                        if color_perturbation is None:
++                            grad_norm = torch.norm(grad_for_perturb, p=2)
++                            perturb = self.adv_rho * grad_for_perturb / (
++                                grad_norm + self.adv_delta
++                            )
++                            xb_adv = (xb + perturb).detach()
++                        else:
++                            xb_adv = color_perturbation(xb.detach(), grad_for_perturb)
+                         logits_adv = model(xb_adv)
+ 

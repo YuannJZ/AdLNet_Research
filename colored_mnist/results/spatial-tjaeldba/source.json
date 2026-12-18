@@ -1,0 +1,13 @@
+{
+  "path": "/workspace/Adversarial-LassoNet/marco/results/phase12-mvMVx9NK/results.json",
+  "sha256": "5bb52766d075c31b198034ae5dd6382e06a60d53da08ec62f31e3468e7489dfb",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "patch": "Top-left aligned occupied cells. offset averages all grid origins.",
+  "radius": "Maximum one-to-one matching within Chebyshev radius. J=M/(A+B-M)."
+}

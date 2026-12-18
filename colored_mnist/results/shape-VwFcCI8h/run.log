@@ -1,0 +1,4 @@
+Starting shape, rho=0, seed=42 on cuda
+  k=52, OOD=0.777, recolor flips=0.000, 13.9s
+Starting shape, rho=0.03, seed=42 on cuda
+  k=50, OOD=0.765, recolor flips=0.000, 21.5s
